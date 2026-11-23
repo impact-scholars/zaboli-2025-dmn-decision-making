@@ -1,0 +1,71 @@
+version: 1
+
+# Converted from Zenodo record 15126279 (https://zenodo.org/records/15126279).
+project:
+  id: isp-zaboli-2025-dmn-decision-making
+  title: "Understanding the Default Mode Network's Computational Role in Decision-Making"
+  doi: 10.5281/zenodo.15126279
+  date: 2025-04-02
+  authors:
+  - name:
+      given: "Amirhossein"
+      family: "Zaboli"
+    affiliations:
+    - "Faculty of Electrical Engineering, Mathematics and Computer Science, University of Twente, Netherlands"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Avisa"
+      family: "Fallah"
+    affiliations:
+    - "National Brain Centre, Iran University of Medical Sciences, Tehran, Iran"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Matthew"
+      family: "Hilton"
+    affiliations:
+    - "Department of Psychology; and Behavioural and Clinical Neuroscience Institute, University of Cambridge, UK"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Tolulope"
+      family: "Oladele"
+    affiliations:
+    - "Department of Anatomy, Faculty of Basic Medical Sciences, University of Medical Sciences, Ondo, Nigeria."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Meghna"
+      family: "Srivastava"
+    affiliations:
+    - "Centre for Human Brain Health, University of Birmingham, UK"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Rezvan"
+      family: "Roushani"
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Mariano"
+      family: "Cabezas Grebol"
+    affiliations:
+    - "Department of Health Sciences, Macquarie University, Australia"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Decision-Making"
+  - "Default Mode Network"
+  - "Reinforcement Learning"
+  - "Logistic Regression"
+  github: https://github.com/impact-scholars/zaboli-2025-dmn-decision-making
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/xT9tuga1csM?feature=shared
+  - file: "ISP2025-Code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/xT9tuga1csM?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
