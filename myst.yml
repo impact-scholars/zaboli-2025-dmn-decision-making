@@ -1,59 +1,55 @@
 version: 1
 
-# Converted from Zenodo record 15126279 (https://zenodo.org/records/15126279).
+# Converted from Zenodo record 15126279 (https://zenodo.org/records/15126279): manuscript PDF,
+# figure, public summary, CRediT sheet and code.
 project:
   id: isp-zaboli-2025-dmn-decision-making
-  title: "Understanding the Default Mode Network's Computational Role in Decision-Making"
+  title: "Understanding the Default Mode Network’s Computational Role in Decision-Making"
   doi: 10.5281/zenodo.15126279
   date: 2025-04-02
   authors:
-  - name:
-      given: "Amirhossein"
-      family: "Zaboli"
+  - name: Amirhossein Zaboli
+    email: zaboliamirhosein@outlook.com
+    corresponding: true
     affiliations:
-    - "Faculty of Electrical Engineering, Mathematics and Computer Science, University of Twente, Netherlands"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Avisa"
-      family: "Fallah"
+    - Faculty of Electrical Engineering, Mathematics and Computer Science, University of Twente, Netherlands
+    roles: [Conceptualization, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Avisa Fallah
+    orcid: 0009-0009-5572-2485
     affiliations:
-    - "National Brain Centre, Iran University of Medical Sciences, Tehran, Iran"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Matthew"
-      family: "Hilton"
+    - National Brain Centre, Iran University of Medical Sciences, Iran
+    roles: [Conceptualization, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Matthew Hilton
     affiliations:
-    - "Department of Psychology; and Behavioural and Clinical Neuroscience Institute, University of Cambridge, UK"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Tolulope"
-      family: "Oladele"
+    - Behavioural and Clinical Neuroscience Institute, Department of Psychology, University of Cambridge, UK
+    roles: [Conceptualization, Methodology, Resources]
+  - name: Tolulope S. Oladele
     affiliations:
-    - "Department of Anatomy, Faculty of Basic Medical Sciences, University of Medical Sciences, Ondo, Nigeria."
-    # roles: from the CRediT sheet
-  - name:
-      given: "Meghna"
-      family: "Srivastava"
+    - Department of Anatomy, Faculty of Basic Medical Sciences, University of Medical Sciences, Ondo, Nigeria
+    roles: [Conceptualization, Writing - review & editing]
+  - name: Meghna Srivastava
     affiliations:
-    - "Centre for Human Brain Health, University of Birmingham, UK"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Rezvan"
-      family: "Roushani"
+    - Centre for Human Brain Health, University of Birmingham, UK
+    roles: [Conceptualization]
+  - name: Rezvan Roushani
+    # The PDF gives Roushani affiliation 6 but prints no affiliation 6; this is the CRediT sheet's.
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization]
   - name:
-      given: "Mariano"
-      family: "Cabezas Grebol"
+      given: Mariano
+      family: Cabezas Grebol
+      literal: Mariano Cabezas Grebol
+    orcid: 0000-0002-4417-1704
     affiliations:
-    - "Department of Health Sciences, Macquarie University, Australia"
-    # roles: from the CRediT sheet
+    - Department of Health Sciences, Macquarie University
+    - Faculty of Medicine and Health, The University of Sydney, Australia
+    roles: [Conceptualization, Formal analysis, Investigation, Methodology, Project administration, Resources, Supervision, Validation, Writing - review & editing]
   keywords:
-  - "Decision-Making"
-  - "Default Mode Network"
-  - "Reinforcement Learning"
-  - "Logistic Regression"
+  - Decision-Making
+  - Default Mode Network
+  - Reinforcement Learning
+  - Logistic Regression
   github: https://github.com/impact-scholars/zaboli-2025-dmn-decision-making
   bibliography:
   - bib.bib
@@ -62,7 +58,7 @@ project:
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/xT9tuga1csM?feature=shared
-  - file: "ISP2025-Code.zip"
+  - file: ISP2025-Code.zip
     title: Code
   options:
     youtube: https://youtu.be/xT9tuga1csM?feature=shared
