@@ -8,6 +8,10 @@ acknowledgements: |
   We warmly thank Manu Raghavan Pullur and Julia Plenert, our dear team members from the previous project, for their incredible work, which inspired and set the stage for this study.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126279>.
+:::
+
 ```{raw:typst}
 #set math.equation(numbering: none)
 ```
